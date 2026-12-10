@@ -1,0 +1,15 @@
+{
+  "name": "Procvičování ZOZ",
+  "short_name": "ZOZ test",
+  "description": "Procvičování otázek ZOZ pro strojvedoucí",
+  "lang": "cs",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef1f5",
+  "theme_color": "#1d3f72",
+  "icons": [
+    {"src": "ikona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "ikona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
