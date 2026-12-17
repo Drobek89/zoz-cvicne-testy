@@ -1,5 +1,5 @@
 // Service worker: web funguje i bez signálu. Při připojení se vždy zkusí stáhnout novou verzi.
-const CACHE = "zoz-999d4ca3";
+const CACHE = "zoz-22341786";
 const SOUBORY = ["./", "./index.html", "./manifest.webmanifest", "./ikona-192.png", "./ikona-512.png"];
 
 self.addEventListener("install", (e) => {
